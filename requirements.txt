@@ -1,0 +1,32 @@
+# Dependencies for analysis.py (LDA vs BERTopic on French texts).
+#
+# Version notes:
+#   - bertopic==0.17.4 and gensim==4.4.0 are the exact versions reported in the
+#     original academic report and recorded in the original run's metadata.
+#   - All other version ranges are taken from the dependency list declared in
+#     analysis.py.
+#   - Runtime validation: the publication script completed full runs on macOS
+#     (Apple silicon, Python 3.11) with current releases resolved from these
+#     ranges and with the package versions recorded for the original run.
+#     BERTopic results did not exactly reproduce the original run (see README).
+#
+# Separate step (not installable through this file): the French spaCy model
+# must be installed with
+#   python -m spacy download fr_core_news_sm
+# (alternatively, run analysis.py with --auto-install).
+
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+plotly>=5.20
+scikit-learn>=1.4
+spacy>=3.7
+umap-learn>=0.5.6
+hdbscan>=0.8.38
+bertopic==0.17.4
+sentence-transformers>=5.0,<6
+transformers>=4.51,<5
+torch>=2.3
+gensim==4.4.0
+scipy>=1.11,<2
+packaging>=23

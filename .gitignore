@@ -1,0 +1,81 @@
+# --- Data: raw datasets and private data (citizen contributions; review before sharing) ---
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+data/
+datasets/
+raw/
+private/
+
+# Exceptions: the two published aggregate result tables (no document-level data).
+# All other CSV files remain excluded.
+!results/equal_k_bertopic_per_seed.csv
+!results/equal_k_multiseed_aggregate.csv
+
+# --- Generated outputs and caches of the analysis ---
+final-analysis-eng/
+BERTopic-cache/
+
+# --- Saved models and embeddings ---
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.model.*
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+
+# --- Reports and slides (PDF) ---
+*.pdf
+
+# --- Python caches, build artefacts and virtual environments ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+
+# --- macOS metadata ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# --- Local IDE configuration ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Environment files and credentials ---
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# --- Logs and temporary files ---
+*.log
+logs/
+*.tmp
+*.bak
+tmp/
+temp/
+
+# Figures (PNG, JPG, SVG) are intentionally NOT ignored, so that selected,
+# reviewed visualisations can be added later.
